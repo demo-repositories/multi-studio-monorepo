@@ -1,0 +1,23 @@
+{
+  "name": "@repo/sanity-config",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "build": "echo 'No build step needed for schema types'",
+    "check-types": "tsc --noEmit",
+    "lint": "echo 'No linting configured'"
+  },
+  "dependencies": {
+    "sanity": "^4.6.1"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "workspace:*",
+    "@types/react": "18.3.17",
+    "typescript": "5.9.2"
+  }
+}
